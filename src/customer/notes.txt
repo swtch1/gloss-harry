@@ -1,0 +1,1 @@
+When checkout completes the system emits an Invoice and notifies the customer.
